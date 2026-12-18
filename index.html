@@ -37,4 +37,20 @@
     display:flex;justify-content:center;gap:10px;margin:10px auto 8px;padding:0 12px;max-width:600px;
   }
   .mode-tab{
-    flex:1;padding:10px 14px;border:2px solid #
+    flex:1;padding:10px 14px;border:2px solid #cbd5e1;border-radius:14px;
+    background:#fff;color:#475569;font:700 15px/1.2 "Noto Sans TC",sans-serif;
+    cursor:pointer;transition:.2s;box-shadow:0 2px 6px rgba(0,0,0,.06);
+  }
+  .mode-tab.active{
+    background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;border-color:#ea580c;
+    box-shadow:0 4px 12px rgba(234,88,12,.3);transform:translateY(-1px);
+  }
+
+  .groupbar{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:980px;margin:8px auto 6px;padding:0 12px}
+  .groupbar button{
+    font:700 15px/1.2 "Noto Sans TC",sans-serif;padding:10px 6px;border:0;border-radius:14px;
+    color:#fff;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.15);transition:.2s;position:relative;
+  }
+  .groupbar button.is-on{outline:3px solid #1e293b;transform:translateY(-2px)}
+  .btn-north{background:linear-gradient(145deg,#fb923c,#fdba74)}
+  .btn-central{background:linear-gradient(14
